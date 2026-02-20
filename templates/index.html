@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="smarty">
+<div class="logo">
+    <span>Second</span> RBrain
+</div>
+<div class="app">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Personalities</h2>
+
+        <button onclick="setBot('smarty')">SMARTy</button>
+        <button onclick="setBot('tasky')">Tasky</button>
+        <button onclick="setBot('funky')">Funky</button>
+
+        
+    </div>
+
+    
+
+<div class="chat-container">
+    <div id="messages" class="messages"></div>
+
+    <div class="input-area">
+        <input id="input" placeholder="Message Second RBrain..." />
+        <button onclick="send()">Send</button>
+    </div>
+</div>
+    
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

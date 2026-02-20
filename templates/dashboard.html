@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="tasky">
+<h1>Task Dashboard</h1>
+
+<div class="card">
+    <h2>Total Tasks</h2>
+    <p id="total">0</p>
+</div>
+
+<div class="card">
+    <h2>Completed</h2>
+    <p id="done">0</p>
+</div>
+
+<script>
+async function load(){
+    const res = await fetch("/api/dashboard");
+    const data = await res.json();
+
+    document.getElementById("total").innerText = data.total;
+    document.getElementById("done").innerText = data.done;
+}
+
+load();
+</script>
+
+</body>
+</html>
